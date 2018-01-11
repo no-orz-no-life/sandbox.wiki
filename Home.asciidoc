@@ -1,3 +1,6 @@
 = Toc
 
 Home: Welcome to the sandbox wiki!
+
+link:++PageName with whitespace++[]
+link:日本語名のページ[]
